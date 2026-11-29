@@ -8,7 +8,7 @@ require (
 	github.com/spf13/cobra v1.10.0
 	gotest.tools/v3 v3.5.2
 	knative.dev/client/pkg v0.0.0-20260729124858-e411e8847500
-	knative.dev/hack v0.0.0-20260428014158-b2a37f1b6e7b
+	knative.dev/hack v0.0.0-20261120143359-8705cd5af80b
 )
 
 require (
